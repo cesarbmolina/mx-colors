@@ -4,6 +4,7 @@ import { ColorServices } from 'src/app/services/colors/colors.service';
 import { ColorInterface, ColorsInterface } from 'src/app/services/colors/colors.model';
 
 @Component({
+  standalone: false,
   selector: 'app-colors',
   templateUrl: './colors.component.html',
   styleUrls: ['./colors.component.scss']
